@@ -59,7 +59,7 @@ export default function VideoCard({ video }: VideoCardProps) {
   };
 
   return (
-    <div className="relative w-full h-full max-w-[450px] aspect-[9/16] bg-black shadow-2xl md:rounded-xl overflow-hidden snap-start flex-shrink-0">
+    <div className="relative w-full h-full bg-black snap-start flex-shrink-0">
       
       <video
         ref={videoRef}
